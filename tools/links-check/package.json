@@ -18,7 +18,7 @@
     "qa": "biome ci",
     "qa-fix": "npm run format; npm run lint",
     "start": "ts-node index.ts",
-    "prepublish": "npm run build"
+    "prepack": "npm run build"
   },
   "files": [
     "bin/",
